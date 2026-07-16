@@ -74,7 +74,7 @@ export default function DashboardCharts({ data }: DashboardChartsProps) {
   const len = inRangeData.length;
   const avgWeight = len ? (inRangeData.reduce((acc, d) => acc + d.weight, 0) / len).toFixed(1) : '0.0';
   const avgFat = len ? (inRangeData.reduce((acc, d) => acc + d.bodyFatPercentage, 0) / len).toFixed(1) : '0.0';
-  const avgRealMuscle = len ? (inRangeData.reduce((acc, d) => acc + d.protein, 0) / len).toFixed(1) : '0.0';
+  const avgRealMuscle = len ? (inRangeData.reduce((acc, d) => acc + d.musclePercentage, 0) / len).toFixed(1) : '0.0';
 
   // Encontrar registros de comparación para la variación en este rango
   let comparisonRecord = null;
