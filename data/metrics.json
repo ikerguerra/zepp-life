@@ -138,5 +138,61 @@
     "bodyFat": 9.09,
     "water": 33.12,
     "protein": 12.65
+  },
+  {
+    "id": "1784565900991ba3nmj9",
+    "date": "2026-07-17",
+    "weight": 57.5,
+    "bmi": 20.6,
+    "musclePercentage": 0,
+    "bodyFatPercentage": 15.8,
+    "waterPercentage": 57.7,
+    "proteinPercentage": 22,
+    "muscle": 45.87,
+    "bodyFat": 9.09,
+    "water": 33.18,
+    "protein": 12.65
+  },
+  {
+    "id": "1784566031135myq9gxe",
+    "date": "2026-07-18",
+    "weight": 56.38,
+    "bmi": 20.2,
+    "musclePercentage": 0,
+    "bodyFatPercentage": 14.9,
+    "waterPercentage": 58.3,
+    "proteinPercentage": 22.2,
+    "muscle": 45.43,
+    "bodyFat": 8.4,
+    "water": 32.87,
+    "protein": 12.52
+  },
+  {
+    "id": "1784566087570pthtbmd",
+    "date": "2026-07-19",
+    "weight": 56.6,
+    "bmi": 20.3,
+    "musclePercentage": 0,
+    "bodyFatPercentage": 15.3,
+    "waterPercentage": 58,
+    "proteinPercentage": 22.1,
+    "muscle": 45.42,
+    "bodyFat": 8.66,
+    "water": 32.83,
+    "protein": 12.51
+  },
+  {
+    "id": "17845661211788w7swjj",
+    "date": "2026-07-20",
+    "weight": 57.15,
+    "bmi": 20.5,
+    "musclePercentage": 0,
+    "bodyFatPercentage": 15.8,
+    "waterPercentage": 57.7,
+    "proteinPercentage": 22,
+    "muscle": 45.59,
+    "bodyFat": 9.03,
+    "water": 32.98,
+    "protein": 12.57
   }
 ]
